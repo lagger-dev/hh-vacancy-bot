@@ -1,0 +1,7 @@
+config.json
+vacancies.db
+vacancies.db-wal
+vacancies.db-shm
+__pycache__/
+venv/
+.venv/
